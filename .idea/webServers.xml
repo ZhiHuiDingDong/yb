@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="9c2225da-b075-4c10-903d-49eaa2530cbb" name="tkh">
+        <fileTransfer accessType="SFTP" host="49.234.107.125" port="6336" sshConfigId="e38868f1-6828-4a7b-b420-359cb5290ae8" sshConfig="root@49.234.107.125:6336 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
